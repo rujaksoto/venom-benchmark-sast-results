@@ -1,0 +1,1230 @@
+{
+  "timestamp": "2026-01-06T16:43:34.612084",
+  "repos_scanned": 87,
+  "successful": 85,
+  "failed": 2,
+  "tools": [
+    "semgrep",
+    "sonar"
+  ],
+  "results": [
+    {
+      "repo": "5ire",
+      "version": "v0.11.0",
+      "language": "TypeScript",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/5ire_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/5ire_sonarqube.json"
+      }
+    },
+    {
+      "repo": "AstrBot",
+      "version": "v3.4.4",
+      "language": "Python",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/AstrBot_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/AstrBot_sonarqube.json"
+      }
+    },
+    {
+      "repo": "AutoGPT",
+      "version": "autogpt-platform-beta-v0.6.0",
+      "language": "Python",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/AutoGPT_semgrep.json"
+      },
+      "sonarqube": {
+        "success": false,
+        "output_file": "sast_results/full_scan/AutoGPT_sonarqube.json"
+      }
+    },
+    {
+      "repo": "DOMPurify",
+      "version": "2.4.1",
+      "language": "JavaScript",
+      "cve_count": 3,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/DOMPurify_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/DOMPurify_sonarqube.json"
+      }
+    },
+    {
+      "repo": "FreshRSS",
+      "version": "1.26.1",
+      "language": "PHP",
+      "cve_count": 6,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/FreshRSS_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/FreshRSS_sonarqube.json"
+      }
+    },
+    {
+      "repo": "Gokapi",
+      "version": "v2.0.0-beta2",
+      "language": "Go",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/Gokapi_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/Gokapi_sonarqube.json"
+      }
+    },
+    {
+      "repo": "LLaMA-Factory",
+      "version": "v0.9.3",
+      "language": "Python",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/LLaMA-Factory_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/LLaMA-Factory_sonarqube.json"
+      }
+    },
+    {
+      "repo": "NextChat",
+      "version": "v2.12.3",
+      "language": "TypeScript",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/NextChat_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/NextChat_sonarqube.json"
+      }
+    },
+    {
+      "repo": "OpenList",
+      "version": "v4.0.0",
+      "language": "Go",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/OpenList_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/OpenList_sonarqube.json"
+      }
+    },
+    {
+      "repo": "Stirling-PDF",
+      "version": "v0.44.3",
+      "language": "Java",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/Stirling-PDF_semgrep.json"
+      },
+      "sonarqube": {
+        "success": false,
+        "output_file": "sast_results/full_scan/Stirling-PDF_sonarqube.json"
+      }
+    },
+    {
+      "repo": "Sunshine",
+      "version": "v2025.122.141614",
+      "language": "C++",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/Sunshine_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/Sunshine_sonarqube.json"
+      }
+    },
+    {
+      "repo": "aiohttp",
+      "version": "v3.10.1",
+      "language": "Python",
+      "cve_count": 3,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/aiohttp_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/aiohttp_sonarqube.json"
+      }
+    },
+    {
+      "repo": "anubis",
+      "version": "v1.15.0",
+      "language": "Go",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/anubis_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/anubis_sonarqube.json"
+      }
+    },
+    {
+      "repo": "apollo",
+      "version": "v2.2.0",
+      "language": "Java",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/apollo_semgrep.json"
+      },
+      "sonarqube": {
+        "success": false,
+        "output_file": "sast_results/full_scan/apollo_sonarqube.json"
+      }
+    },
+    {
+      "repo": "axios",
+      "version": "v1.7.9",
+      "language": "JavaScript",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/axios_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/axios_sonarqube.json"
+      }
+    },
+    {
+      "repo": "beego",
+      "version": "v2.3.5",
+      "language": "Go",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/beego_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/beego_sonarqube.json"
+      }
+    },
+    {
+      "repo": "below",
+      "version": "v0.8.1",
+      "language": "Rust",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/below_semgrep.json"
+      },
+      "sonarqube": {
+        "success": false,
+        "output_file": "sast_results/full_scan/below_sonarqube.json"
+      }
+    },
+    {
+      "repo": "binance-trading-bot",
+      "version": "v0.0.98",
+      "language": "JavaScript",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/binance-trading-bot_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/binance-trading-bot_sonarqube.json"
+      }
+    },
+    {
+      "repo": "browser-use",
+      "version": "0.1.44",
+      "language": "Python",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/browser-use_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/browser-use_sonarqube.json"
+      }
+    },
+    {
+      "repo": "changedetection.io",
+      "version": "0.50.3",
+      "language": "Python",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/changedetection.io_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/changedetection.io_sonarqube.json"
+      }
+    },
+    {
+      "repo": "chisel",
+      "version": "v1.9.1",
+      "language": "Go",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/chisel_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/chisel_sonarqube.json"
+      }
+    },
+    {
+      "repo": "cobalt",
+      "version": "44f842997e7891ba1ddacf18aabeb3fab946937a",
+      "language": "Svelte",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/cobalt_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/cobalt_sonarqube.json"
+      }
+    },
+    {
+      "repo": "code-server",
+      "version": "v4.99.3",
+      "language": "TypeScript",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/code-server_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/code-server_sonarqube.json"
+      }
+    },
+    {
+      "repo": "composer",
+      "version": "2.7.6",
+      "language": "PHP",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/composer_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/composer_sonarqube.json"
+      }
+    },
+    {
+      "repo": "coolify",
+      "version": "v4.0.0-beta.373",
+      "language": "PHP",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/coolify_semgrep.json"
+      },
+      "sonarqube": {
+        "success": false,
+        "output_file": "sast_results/full_scan/coolify_sonarqube.json"
+      }
+    },
+    {
+      "repo": "copyparty",
+      "version": "v1.16.14",
+      "language": "Python",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/copyparty_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/copyparty_sonarqube.json"
+      }
+    },
+    {
+      "repo": "core",
+      "version": "2024.1.5",
+      "language": "Python",
+      "cve_count": 1,
+      "semgrep": {
+        "success": false,
+        "output_file": ""
+      },
+      "sonarqube": {
+        "success": false,
+        "output_file": "sast_results/full_scan/core_sonarqube.json"
+      }
+    },
+    {
+      "repo": "deno",
+      "version": "v1.41.3",
+      "language": "Rust",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/deno_semgrep.json"
+      },
+      "sonarqube": {
+        "success": false,
+        "output_file": "sast_results/full_scan/deno_sonarqube.json"
+      }
+    },
+    {
+      "repo": "ecapture",
+      "version": "v1.5.2",
+      "language": "C",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/ecapture_semgrep.json"
+      },
+      "sonarqube": {
+        "success": false,
+        "output_file": "sast_results/full_scan/ecapture_sonarqube.json"
+      }
+    },
+    {
+      "repo": "electron",
+      "version": "v31.0.0",
+      "language": "C++",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/electron_semgrep.json"
+      },
+      "sonarqube": {
+        "success": false,
+        "output_file": "sast_results/full_scan/electron_sonarqube.json"
+      }
+    },
+    {
+      "repo": "express",
+      "version": "4.19.1",
+      "language": "JavaScript",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/express_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/express_sonarqube.json"
+      }
+    },
+    {
+      "repo": "fastify",
+      "version": "v5.0.0",
+      "language": "JavaScript",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/fastify_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/fastify_sonarqube.json"
+      }
+    },
+    {
+      "repo": "fiber",
+      "version": "v2.52.6",
+      "language": "Go",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/fiber_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/fiber_sonarqube.json"
+      }
+    },
+    {
+      "repo": "firecrawl",
+      "version": "v1.1.0",
+      "language": "TypeScript",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/firecrawl_semgrep.json"
+      },
+      "sonarqube": {
+        "success": false,
+        "output_file": "sast_results/full_scan/firecrawl_sonarqube.json"
+      }
+    },
+    {
+      "repo": "flask",
+      "version": "3.1.0",
+      "language": "Python",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/flask_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/flask_sonarqube.json"
+      }
+    },
+    {
+      "repo": "ghostty",
+      "version": "v1.0.0",
+      "language": "Zig",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/ghostty_semgrep.json"
+      },
+      "sonarqube": {
+        "success": false,
+        "output_file": "sast_results/full_scan/ghostty_sonarqube.json"
+      }
+    },
+    {
+      "repo": "gin-vue-admin",
+      "version": "v2.6.5",
+      "language": "Go",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/gin-vue-admin_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/gin-vue-admin_sonarqube.json"
+      }
+    },
+    {
+      "repo": "git-lfs",
+      "version": "v0.1.0",
+      "language": "Go",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/git-lfs_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/git-lfs_sonarqube.json"
+      }
+    },
+    {
+      "repo": "go-redis",
+      "version": "v9.5.1",
+      "language": "Go",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/go-redis_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/go-redis_sonarqube.json"
+      }
+    },
+    {
+      "repo": "gogs",
+      "version": "v0.13.2",
+      "language": "Go",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/gogs_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/gogs_sonarqube.json"
+      }
+    },
+    {
+      "repo": "gpt_academic",
+      "version": "version3.91",
+      "language": "Python",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/gpt_academic_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/gpt_academic_sonarqube.json"
+      }
+    },
+    {
+      "repo": "grpc-node",
+      "version": "@grpc/grpc-js@1.10.8",
+      "language": "TypeScript",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/grpc-node_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/grpc-node_sonarqube.json"
+      }
+    },
+    {
+      "repo": "helm",
+      "version": "v3.17.2",
+      "language": "Go",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/helm_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/helm_sonarqube.json"
+      }
+    },
+    {
+      "repo": "hugo",
+      "version": "v0.123.0",
+      "language": "Go",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/hugo_semgrep.json"
+      },
+      "sonarqube": {
+        "success": false,
+        "output_file": "sast_results/full_scan/hugo_sonarqube.json"
+      }
+    },
+    {
+      "repo": "jellyfin",
+      "version": "v10.9.0",
+      "language": "C#",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/jellyfin_semgrep.json"
+      },
+      "sonarqube": {
+        "success": false,
+        "output_file": "sast_results/full_scan/jellyfin_sonarqube.json"
+      }
+    },
+    {
+      "repo": "jq",
+      "version": "jq-1.8.0",
+      "language": "C",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/jq_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/jq_sonarqube.json"
+      }
+    },
+    {
+      "repo": "jsPDF",
+      "version": "v3.0.0",
+      "language": "JavaScript",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/jsPDF_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/jsPDF_sonarqube.json"
+      }
+    },
+    {
+      "repo": "kin-openapi",
+      "version": "v0.131.0",
+      "language": "Go",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/kin-openapi_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/kin-openapi_sonarqube.json"
+      }
+    },
+    {
+      "repo": "kit",
+      "version": "@sveltejs/adapter-vercel@5.4.8",
+      "language": "JavaScript",
+      "cve_count": 3,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/kit_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/kit_sonarqube.json"
+      }
+    },
+    {
+      "repo": "langflow",
+      "version": "1.2.0",
+      "language": "Python",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/langflow_semgrep.json"
+      },
+      "sonarqube": {
+        "success": false,
+        "output_file": "sast_results/full_scan/langflow_sonarqube.json"
+      }
+    },
+    {
+      "repo": "layui",
+      "version": "v2.9.16",
+      "language": "JavaScript",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/layui_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/layui_sonarqube.json"
+      }
+    },
+    {
+      "repo": "linkwarden",
+      "version": "v2.10.2",
+      "language": "TypeScript",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/linkwarden_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/linkwarden_sonarqube.json"
+      }
+    },
+    {
+      "repo": "listmonk",
+      "version": "v4.0.0",
+      "language": "Go",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/listmonk_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/listmonk_sonarqube.json"
+      }
+    },
+    {
+      "repo": "livewire",
+      "version": "v3.5.1",
+      "language": "PHP",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/livewire_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/livewire_sonarqube.json"
+      }
+    },
+    {
+      "repo": "llama.cpp",
+      "version": "b7631",
+      "language": "C++",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/llama.cpp_semgrep.json"
+      },
+      "sonarqube": {
+        "success": false,
+        "output_file": "sast_results/full_scan/llama.cpp_sonarqube.json"
+      }
+    },
+    {
+      "repo": "localsend",
+      "version": "v1.16.1",
+      "language": "Dart",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/localsend_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/localsend_sonarqube.json"
+      }
+    },
+    {
+      "repo": "mermaid",
+      "version": "v10.9.2",
+      "language": "TypeScript",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/mermaid_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/mermaid_sonarqube.json"
+      }
+    },
+    {
+      "repo": "metabase",
+      "version": "v0.52.16",
+      "language": "Clojure",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/metabase_semgrep.json"
+      },
+      "sonarqube": {
+        "success": false,
+        "output_file": ""
+      }
+    },
+    {
+      "repo": "mitmproxy",
+      "version": "v11.1.0",
+      "language": "Python",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/mitmproxy_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/mitmproxy_sonarqube.json"
+      }
+    },
+    {
+      "repo": "moby",
+      "version": "v19.03.15",
+      "language": "Go",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/moby_semgrep.json"
+      },
+      "sonarqube": {
+        "success": false,
+        "output_file": "sast_results/full_scan/moby_sonarqube.json"
+      }
+    },
+    {
+      "repo": "n8n",
+      "version": "n8n@1.97.0",
+      "language": "TypeScript",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/n8n_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/n8n_sonarqube.json"
+      }
+    },
+    {
+      "repo": "next.js",
+      "version": "v12.3.5",
+      "language": "JavaScript",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/next.js_semgrep.json"
+      },
+      "sonarqube": {
+        "success": false,
+        "output_file": "sast_results/full_scan/next.js_sonarqube.json"
+      }
+    },
+    {
+      "repo": "nuxt",
+      "version": "v3.15.4",
+      "language": "TypeScript",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/nuxt_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/nuxt_sonarqube.json"
+      }
+    },
+    {
+      "repo": "open-webui",
+      "version": "v0.6.5",
+      "language": "Svelte",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/open-webui_semgrep.json"
+      },
+      "sonarqube": {
+        "success": false,
+        "output_file": "sast_results/full_scan/open-webui_sonarqube.json"
+      }
+    },
+    {
+      "repo": "pagefind",
+      "version": "v1.1.0",
+      "language": "Rust",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/pagefind_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/pagefind_sonarqube.json"
+      }
+    },
+    {
+      "repo": "ragflow",
+      "version": "v0.15.1",
+      "language": "Python",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/ragflow_semgrep.json"
+      },
+      "sonarqube": {
+        "success": false,
+        "output_file": "sast_results/full_scan/ragflow_sonarqube.json"
+      }
+    },
+    {
+      "repo": "rails",
+      "version": "v7.0.7",
+      "language": "Ruby",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/rails_semgrep.json"
+      },
+      "sonarqube": {
+        "success": false,
+        "output_file": "sast_results/full_scan/rails_sonarqube.json"
+      }
+    },
+    {
+      "repo": "react-router",
+      "version": "@react-router/architect@7.5.1",
+      "language": "TypeScript",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/react-router_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/react-router_sonarqube.json"
+      }
+    },
+    {
+      "repo": "redis",
+      "version": "7.0.0",
+      "language": "C",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/redis_semgrep.json"
+      },
+      "sonarqube": {
+        "success": false,
+        "output_file": "sast_results/full_scan/redis_sonarqube.json"
+      }
+    },
+    {
+      "repo": "requests",
+      "version": "v2.32.3",
+      "language": "Python",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/requests_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/requests_sonarqube.json"
+      }
+    },
+    {
+      "repo": "rust",
+      "version": "1.80.1",
+      "language": "Rust",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/rust_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/rust_sonarqube.json"
+      }
+    },
+    {
+      "repo": "solid",
+      "version": "v1.9.3",
+      "language": "TypeScript",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/solid_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/solid_sonarqube.json"
+      }
+    },
+    {
+      "repo": "starship",
+      "version": "v1.0.0",
+      "language": "Rust",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/starship_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/starship_sonarqube.json"
+      }
+    },
+    {
+      "repo": "stats",
+      "version": "v2.11.20",
+      "language": "Swift",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/stats_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/stats_sonarqube.json"
+      }
+    },
+    {
+      "repo": "svelte",
+      "version": "svelte@4.2.18",
+      "language": "JavaScript",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/svelte_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/svelte_sonarqube.json"
+      }
+    },
+    {
+      "repo": "tabby",
+      "version": "v1.0.216",
+      "language": "TypeScript",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/tabby_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/tabby_sonarqube.json"
+      }
+    },
+    {
+      "repo": "tensorflow",
+      "version": "v2.12.0",
+      "language": "C++",
+      "cve_count": 1,
+      "semgrep": {
+        "success": false,
+        "output_file": ""
+      },
+      "sonarqube": {
+        "success": false,
+        "output_file": "sast_results/full_scan/tensorflow_sonarqube.json"
+      }
+    },
+    {
+      "repo": "tornado",
+      "version": "v6.4.1",
+      "language": "Python",
+      "cve_count": 2,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/tornado_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/tornado_sonarqube.json"
+      }
+    },
+    {
+      "repo": "trix",
+      "version": "2.1.3",
+      "language": "JavaScript",
+      "cve_count": 4,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/trix_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/trix_sonarqube.json"
+      }
+    },
+    {
+      "repo": "trpc",
+      "version": "v11.0.0",
+      "language": "TypeScript",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/trpc_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/trpc_sonarqube.json"
+      }
+    },
+    {
+      "repo": "uptime-kuma",
+      "version": "1.23.0",
+      "language": "JavaScript",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/uptime-kuma_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/uptime-kuma_sonarqube.json"
+      }
+    },
+    {
+      "repo": "vaultwarden",
+      "version": "1.32.7",
+      "language": "Rust",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/vaultwarden_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/vaultwarden_sonarqube.json"
+      }
+    },
+    {
+      "repo": "vim",
+      "version": "v9.1.1197",
+      "language": "Vim Script",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/vim_semgrep.json"
+      },
+      "sonarqube": {
+        "success": false,
+        "output_file": "sast_results/full_scan/vim_sonarqube.json"
+      }
+    },
+    {
+      "repo": "vite",
+      "version": "v6.3.0",
+      "language": "TypeScript",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/vite_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/vite_sonarqube.json"
+      }
+    },
+    {
+      "repo": "vscode",
+      "version": "1.100.0",
+      "language": "TypeScript",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/vscode_semgrep.json"
+      },
+      "sonarqube": {
+        "success": false,
+        "output_file": ""
+      }
+    },
+    {
+      "repo": "webpack",
+      "version": "v5.93.0",
+      "language": "JavaScript",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/webpack_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/webpack_sonarqube.json"
+      }
+    },
+    {
+      "repo": "ws",
+      "version": "8.17.0",
+      "language": "JavaScript",
+      "cve_count": 1,
+      "semgrep": {
+        "success": true,
+        "output_file": "sast_results/full_scan/ws_semgrep.json"
+      },
+      "sonarqube": {
+        "success": true,
+        "output_file": "sast_results/full_scan/ws_sonarqube.json"
+      }
+    }
+  ]
+}

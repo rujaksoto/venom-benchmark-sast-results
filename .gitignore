@@ -1,0 +1,25 @@
+# Exclude cloned repositories (too large for GitHub)
+repositories/
+
+# Exclude large individual scan result JSONs
+sast_results/full_scan/*_semgrep.json
+sast_results/full_scan/*_sonarqube.json
+sast_results/pilot_results/
+sast_results/test_script2/
+sast_results/test_script3/
+sast_results/pipeline_test/
+sast_results/sonar_test/
+
+# Exclude backup and temp files
+*.backup
+*.log
+*.tar.gz
+retry_*.py
+retry_*.sh
+retry_*.log
+retry_*.txt
+scan_log.txt
+sonar_rescan_log.txt
+failed_repos.txt
+nohup.out
+demo_*.py

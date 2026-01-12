@@ -1,0 +1,87 @@
+{
+  "timestamp": "2026-01-06T15:56:23.975332",
+  "repos_scanned": 6,
+  "successful": 2,
+  "failed": 4,
+  "tools": [
+    "sonar"
+  ],
+  "results": [
+    {
+      "repo": "rust",
+      "version": "1.80.1",
+      "language": "Rust",
+      "cve_count": 1,
+      "sonarqube": {
+        "success": true,
+        "total": 3073,
+        "severity": {
+          "CRITICAL": 2393,
+          "HIGH": 300,
+          "MEDIUM": 378,
+          "LOW": 2,
+          "INFO": 0
+        },
+        "output_file": "sast_results/full_scan/rust_sonarqube.json"
+      }
+    },
+    {
+      "repo": "core",
+      "version": "2024.1.5",
+      "language": "Python",
+      "cve_count": 1,
+      "sonarqube": {
+        "success": false,
+        "error": "API error 400"
+      }
+    },
+    {
+      "repo": "next.js",
+      "version": "v12.3.5",
+      "language": "JavaScript",
+      "cve_count": 1,
+      "sonarqube": {
+        "success": false,
+        "error": "API error 400"
+      }
+    },
+    {
+      "repo": "metabase",
+      "version": "v0.52.16",
+      "language": "Clojure",
+      "cve_count": 1,
+      "sonarqube": {
+        "success": false,
+        "error": "API error 400"
+      }
+    },
+    {
+      "repo": "n8n",
+      "version": "n8n@1.97.0-49-g4865d1e360",
+      "language": "TypeScript",
+      "cve_count": 1,
+      "sonarqube": {
+        "success": true,
+        "total": 9747,
+        "severity": {
+          "CRITICAL": 1681,
+          "HIGH": 2164,
+          "MEDIUM": 5613,
+          "LOW": 289,
+          "INFO": 0
+        },
+        "output_file": "sast_results/full_scan/n8n_sonarqube.json"
+      }
+    },
+    {
+      "repo": "vscode",
+      "version": "1.100.0",
+      "language": "TypeScript",
+      "cve_count": 1,
+      "sonarqube": {
+        "success": false,
+        "error": "API error 400"
+      }
+    }
+  ]
+}

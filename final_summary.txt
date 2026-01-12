@@ -1,0 +1,72 @@
+================================================================================
+VENOM BENCHMARK - 100 REPOS CLONE & VERIFICATION SUMMARY
+================================================================================
+Date: January 5, 2026
+
+OVERALL RESULTS:
+================================================================================
+Total Repos: 100
+✅ Successfully on Vulnerable Versions: 98/100 (98%)
+❌ Cannot be Fixed (No Tags): 2/100 (2%)
+
+INITIAL CLONE STATUS:
+================================================================================
+- Automatic Success (found version tags): 85/100
+- Required Manual Verification: 15/100
+
+MANUAL VERIFICATION & FIXES:
+================================================================================
+
+CATEGORY 1: Repos with No CVE ID (7 repos)
+--------------------------------------------
+Status: 6 FIXED, 1 SKIP
+
+✅ FIXED (6 repos):
+  1. chrome-php/chrome      → v1.13.0 (< 1.14.0)
+  2. urllib3/urllib3        → 2.5.0 (< 2.6.0)
+  3. laravel/reverb         → v1.3.1 (< 1.4.0)
+  4. gaul/s3proxy           → s3proxy-2.5.0 (< 2.6.0)
+  5. thephpleague/commonmark → 2.6.2 (< 2.7.0)
+  6. grpc/grpc-node         → v1.10.1 (>= 1.10.0, < 1.10.9)
+
+❌ SKIP (1 repo):
+  7. microsoft/sudo         → No version tags in repository
+
+CATEGORY 2: GHSA Query Unsuccessful (8 repos)
+-----------------------------------------------
+Status: 7 FIXED, 1 SKIP
+
+✅ FIXED (7 repos):
+  1. jqlang/jq              → jq-1.8.0
+  2. Forceu/Gokapi          → v1.9.6 (< 2.0.0)
+  3. rust-lang/rust         → 1.80.1 (< 1.81.0)
+  4. coollabsio/coolify     → v4.0.0-beta.373 (< beta.374)
+  5. nuxt/nuxt              → v3.15.4 (>3.0.0, <3.16.0)
+  6. sveltejs/kit           → @sveltejs/kit@2.20.4 (<2.20.5)
+  7. Significant-Gravitas/AutoGPT → autogpt-platform-beta-v0.6.0 (<0.6.1)
+
+❌ SKIP (1 repo):
+  8. imputnet/cobalt        → No version tags in repository
+
+REPOS THAT CANNOT BE FIXED (2 total):
+================================================================================
+1. microsoft/sudo - No version tags exist in repository
+2. imputnet/cobalt - No version tags exist in repository
+
+VERIFICATION SCRIPT:
+================================================================================
+Run: ./check_versions.sh
+Location: /home/farid/reed_tests/Diff_Analysis/venom_benchmark/
+
+NEXT STEPS:
+================================================================================
+1. ✅ 98 repos ready for SAST scanning (Semgrep + SonarQube)
+2. ⚠️  2 repos (sudo, cobalt) can be scanned but on latest/patched versions
+3. Ready to proceed with scan phase
+
+SCAN COMMAND:
+================================================================================
+python3 1_clone_and_scan.py --scan-only --tools semgrep,sonar \
+  --sonar-token squ_994bf5fd5d95ff434c4f9072f328eb9fad656fc2
+
+================================================================================
